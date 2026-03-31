@@ -1,8 +1,8 @@
 # 임성수 | 강사
 
 ## 소개
-안녕하세요! Claude Code와 Cursor를 활용하는 개발자입니다.
-AI 전문 강사입니다.
+안녕하세요! Claude Code와 Cursor를 활용하는 AI 전문 강사입니다.
+최고의 서비스로 모시겠습니다.
 
 ## 기술 스택
 - HTML / CSS / JavaScript
